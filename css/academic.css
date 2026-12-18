@@ -1,0 +1,64 @@
+* { box-sizing: border-box }
+:root { --ink:#152f49; --blue:#095f96; --muted:#516476; --line:#dbe4eb }
+body { margin:0; color:#293e50; font:16px/1.62 "Segoe UI",Arial,"Microsoft YaHei",sans-serif }
+.wrap { width:min(94%,1000px); margin:auto }
+a { color:var(--blue); text-decoration:none; text-underline-offset:4px }
+a:hover, aside a { text-decoration:underline }
+header { border-top:4px solid var(--ink); border-bottom:1px solid var(--line) }
+.bar,.heading,footer { display:flex; align-items:center; justify-content:space-between }
+.bar { min-height:72px }
+.brand,h1,h2 { color:var(--ink); font-family:Georgia,serif }
+.brand { display:flex; align-items:center; gap:12px; font-size:21px; font-weight:bold }
+.brand span { background:var(--ink); color:white; border-radius:5px; width:37px; text-align:center; font:20px/37px Georgia,serif }
+nav,.links,.meta { display:flex; flex-wrap:wrap; gap:8px 26px; font-weight:600; font-size:15px }
+nav a { color:var(--ink) }
+section { scroll-margin-top:20px }
+#About { display:grid; grid-template-columns:22% 1fr; gap:5%; align-items:center; margin:46px 0 32px }
+.portrait { width:100%; height:auto; border-radius:9px; box-shadow:0 4px 18px #18395714 }
+h1,h2,h3,p { margin:0 }
+h1 { font-size:clamp(36px,4vw,50px); line-height:1.14; letter-spacing:-1.5px }
+.role { font-size:20px; color:var(--blue); font-weight:600; margin-top:6px }
+.dept,dt,footer,article p { color:var(--muted); font-size:15px }
+.links { margin:16px 0 19px }
+.links a { display:inline-flex; align-items:center; gap:7px }
+svg { width:18px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round }
+#About p:last-child { margin-top:10px }
+aside { padding:16px 23px; border-left:4px solid var(--blue); background:#f1f7fb; font-size:15px; line-height:1.85 }
+aside strong { font-size:17px; color:var(--ink) }
+section + section, #Publications { margin-top:42px }
+h2 { font-size:32px; line-height:1.3 }
+.heading,#Education h2,#Service h2 { border-bottom:2px solid var(--ink); padding-bottom:12px }
+select { color:var(--ink); font:600 14px "Segoe UI",sans-serif; padding:7px 12px; border:1px solid #b2c5d3; border-radius:5px; background:white; cursor:pointer }
+article { display:flex; align-items:center; gap:4%; padding:24px 0; border-bottom:1px solid var(--line) }
+[hidden] { display:none }
+article img { width:22%; flex:none; height:122px; object-fit:contain }
+article div { min-width:0 }
+h3 { font-size:19px; line-height:1.4; color:var(--ink) }
+article p { margin:6px 0 8px }
+b { color:var(--ink) }
+.meta { gap:5px 16px; font-size:14px; align-items:baseline }
+.meta strong { color:#146962 }
+.meta a { text-decoration:underline; text-decoration-color:#adcadb }
+.meta a:hover { text-decoration-color:currentColor }
+dl { display:grid; grid-template-columns:190px 1fr; gap:12px; margin:22px 0 }
+dd { margin:0 }
+footer { margin-top:50px; border-top:1px solid var(--line); padding:24px 0 36px }
+@media(max-width:760px) {
+  .wrap { width:90% }
+  .bar { flex-direction:column; gap:13px; padding:14px 0 }
+  nav { width:100%; justify-content:space-evenly; gap:8px; font-size:14px }
+  #About { display:block; margin:28px 0 22px }
+  .portrait { float:right; width:24%; max-width:135px; margin:0 0 12px 12px }
+  h1 { font-size:clamp(26px,7vw,36px) }
+  .role { font-size:16px; line-height:1.4; margin-bottom:5px }
+  .dept { font-size:14px }
+  .links { clear:both; gap:6px 16px; font-size:14px }
+  aside { padding:13px 16px }
+  h2 { font-size:26px }
+  h3 { font-size:18px }
+  article { flex-direction:column; align-items:start; gap:16px }
+  article img { width:100%; height:auto; max-height:190px }
+  dl { display:block }
+  dt { margin-top:16px }
+  footer { font-size:12px; flex-wrap:wrap; gap:12px }
+}
